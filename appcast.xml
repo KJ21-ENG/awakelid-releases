@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>AwakeLid</title>
+        <item>
+            <title>1.1.0</title>
+            <pubDate>Sat, 28 Nov 2026 21:26:41 +0530</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://kj21-eng.github.io/awakelid-releases/downloads/AwakeLid-1.1.0.dmg" length="3620704" type="application/octet-stream" sparkle:edSignature="Vn6w/RB41s2DLdfqJ76sOfA3hZTESATBqBW3H3tOoDrRH4gc93BmnT+SKJVFxoSL98LBFxGfznAjTHJkWPyJBw=="/>
+        </item>
+    </channel>
+</rss>
