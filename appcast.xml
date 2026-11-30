@@ -3,6 +3,18 @@
     <channel>
         <title>AwakeLid</title>
         <item>
+            <title>1.1.2</title>
+            <pubDate>Mon, 30 Nov 2026 06:44:06 +0530</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://kj21-eng.github.io/awakelid-releases/downloads/AwakeLid-1.1.2.dmg" length="2109208" type="application/octet-stream" sparkle:edSignature="Nfc8Lf92M6YO7pHN/MfYJYEpAZJQidvVff9J2V0jhuItMLuAt7yoCNrPqyXaQe/4ifZK4ZMN8Rsvz8bUEaTHDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://kj21-eng.github.io/awakelid-releases/downloads/AwakeLid5-4.delta" sparkle:deltaFrom="4" length="694662" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UgAG9CscWKnnvz+DPsqjhheYSPsslGKqipP5h3hDLKbHUdM2xl/DuvnnbkHnagYN/H5J4ZpKPq1rEyWjzPwnBg=="/>
+                <enclosure url="https://kj21-eng.github.io/awakelid-releases/downloads/AwakeLid5-3.delta" sparkle:deltaFrom="3" length="708242" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HmNrW59rR3pvQjMYqNOCLpdm3zn5ujuU6wiVkXPFCAkp5QZmFH89NLFXoD4n4DzvqLkQL/QJdvFhFTrbtO4jDw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.1</title>
             <pubDate>Sat, 28 Nov 2026 23:42:50 +0530</pubDate>
             <sparkle:version>4</sparkle:version>
